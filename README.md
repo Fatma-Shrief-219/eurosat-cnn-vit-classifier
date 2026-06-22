@@ -98,11 +98,11 @@ The CNN-ViT Hybrid model achieved the highest overall performance, demonstrating
 
 ### Accuracy Curve
 
-![Accuracy](assets/accuracy_curve.png)
+![Accuracy](accuracy_curve.png)
 
 ### Loss Curve
 
-![Loss](assets/loss_curve.png)
+![Loss](loss_curve.png)
 
 ---
 
