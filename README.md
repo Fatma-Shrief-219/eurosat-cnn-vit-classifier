@@ -154,9 +154,7 @@ eurosat-cnn-vit-classifier/
 │
 ├── assets/
 │   ├── app_home.png
-│   ├── prediction_result.png
-│   ├── accuracy_curve.png
-│   └── loss_curve.png
+│   └── prediction_result.png
 │
 └── notebooks/
 ```
