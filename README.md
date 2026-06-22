@@ -94,18 +94,6 @@ The CNN-ViT Hybrid model achieved the highest overall performance, demonstrating
 
 ---
 
-## 📈 Training Results
-
-### Accuracy Curve
-
-![Accuracy](accuracy_curve.png)
-
-### Loss Curve
-
-![Loss](loss_curve.png)
-
----
-
 ## 🖥️ Streamlit Application
 
 The project includes an interactive Streamlit web application that allows users to:
@@ -117,11 +105,11 @@ The project includes an interactive Streamlit web application that allows users 
 
 ### Application Preview
 
-![Application Home](app_home.png)
+![Application Home](./app_home.png)
 
 ### Prediction Example
 
-![Prediction Result](prediction_result.png)
+![Prediction Result](./prediction_result.png)
 
 ---
 
