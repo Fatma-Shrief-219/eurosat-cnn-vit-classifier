@@ -117,11 +117,11 @@ The project includes an interactive Streamlit web application that allows users 
 
 ### Application Preview
 
-![Application Home](assets/app_home.png)
+![Application Home](app_home.png)
 
 ### Prediction Example
 
-![Prediction Result](assets/prediction_result.png)
+![Prediction Result](prediction_result.png)
 
 ---
 
